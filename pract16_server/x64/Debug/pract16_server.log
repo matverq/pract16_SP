@@ -1,0 +1,6 @@
+﻿  pract16_server.cpp
+C:\Users\Carbonium\Downloads\pract16_server\pract16_server.cpp(75,28): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Carbonium\Downloads\pract16_server\pract16_server.cpp(92,28): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Carbonium\Downloads\pract16_server\pract16_server.cpp(154,28): warning C4018: >=: несоответствие типов со знаком и без знака
+C:\Users\Carbonium\Downloads\pract16_server\pract16_server.cpp(162,28): warning C4018: >=: несоответствие типов со знаком и без знака
+  pract16_server.vcxproj -> C:\Users\Carbonium\Downloads\pract16\x64\Debug\pract16_server.exe
